@@ -133,3 +133,4 @@ Misura di partenza (sessione 97f16a39, 2026-10-30, `http://192.168.1.40:8000`): 
 - **Causa:** `errors/404.blade.php` include direttamente la vista `cms::components.head`, che usa anche `$stylesheet` (prop del componente); l'include non la passava e ogni pagina inesistente rispondeva 500.
 - **Correzione:** l'include passa anche `stylesheet`. La vista condivisa di Cms non cambia: il suo test di contratto fissa quella riga.
 - **Verifica:** `Modules/TechPlanner/tests/Feature/NotFoundPageTest.php` da fallito a passato; suite del modulo TechPlanner 157 passati, 1 saltato.
+- **Contratto protetto dal test (issue `laraxot/base_techplanner_fila5#119`):** `noindex, follow`, nessun canonical ne' alternative linguistiche, link a home, servizi e contatti nel corpo della pagina.
