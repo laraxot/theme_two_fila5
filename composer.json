@@ -1,8 +1,8 @@
 {
     "name": "laraxot/theme-two",
-    "description": "Tema Two per <nome progetto>",
+    "description": "Tema Two per Laraxot: frontend Blade con Tailwind CSS 4, Vite e componenti Filament 5, dal monorepo TechPlanner.",
     "type": "theme",
-    "license": "proprietary",
+    "license": "MIT",
     "autoload": {
         "psr-4": {
             "Themes\\Two\\": "app/"
@@ -35,5 +35,17 @@
         "allow-plugins": {
             "pestphp/pest-plugin": true
         }
-    }
+    },
+    "keywords": [
+        "theme",
+        "frontend",
+        "blade",
+        "tailwindcss",
+        "vite",
+        "laravel",
+        "filament",
+        "filament-5",
+        "laraxot",
+        "php"
+    ]
 }
