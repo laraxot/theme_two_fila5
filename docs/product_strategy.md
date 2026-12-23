@@ -576,7 +576,7 @@ Theme Two occupies a unique position as the only Vue.js-focused theme in the Lar
 - [Product Requirements Document](prd.md)
 - [Product Roadmap](product_roadmap.md)
 - [Product Launch Plan](product_launch_plan.md)
-- [User Research](user_research.md)
+- [User Research](wiki/reference/raccolta-funzionalita.md#user-research-48c8d57f4a)
 
 ### References
 - Vue.js Documentation: https://vuejs.org/

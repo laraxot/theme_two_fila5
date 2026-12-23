@@ -14,7 +14,7 @@ tags: [seo, inbound, backlink, outreach, social, techplanner]
 
 Dopo contenuti e SEO tecnica (story [0016](0016-seo-parole-chiave-sottana.story.md)) manca l'autorità: link da siti del settore
 e del territorio. Si ottengono con una pagina che altri vogliono citare e con relazioni vere (ordini, associazioni, riviste,
-fornitori), mai comprandoli. Guida operativa: [../seo/inbound-marketing.md](../seo/inbound-marketing.md).
+fornitori), mai comprandoli. Guida operativa: [../seo/inbound-marketing.md](../wiki/reference/raccolta-funzionalita.md#inbound-marketing-d68691c51f).
 
 ## Accettazione
 

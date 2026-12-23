@@ -463,7 +463,7 @@ This document outlines the launch plan for Theme Two v1.0, marking the transitio
 - [Product Requirements Document](prd.md)
 - [Product Roadmap](product_roadmap.md)
 - [Product Strategy](product_strategy.md)
-- [User Research](user_research.md)
+- [User Research](wiki/reference/raccolta-funzionalita.md#user-research-48c8d57f4a)
 
 ### Contacts
 - Press: press@themetwo.example

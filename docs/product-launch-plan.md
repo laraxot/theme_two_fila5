@@ -52,5 +52,5 @@ Rilasciare **Two** in modo controllato, misurabile e coerente con il suo ruolo: 
 ## Collegamenti
 
 - [PRD](prd.md)
-- [User Research](user-research.md)
+- [User Research](wiki/reference/raccolta-funzionalita.md#user-research-5e269cacf7)
 - [Indice centrale](../../../../docs/project/PRODUCT_DOCS_INDEX_2026_03_12.md)

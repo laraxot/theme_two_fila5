@@ -36,12 +36,12 @@ Questo file è l'**unico indice** della docs del tema (i vecchi `00-index.md` / 
 
 | Area | Documenti principali |
 |------|----------------------|
-| Build e asset | [asset-management](./asset-management.md), [vite-build-guide](./vite-build-guide.md), [main-files-organization-rule](./main-files-organization-rule.md) |
+| Build e asset | [asset-management](./asset-management.md), [vite-build-guide](wiki/reference/raccolta-funzionalita.md#vite-build-guide-9671408766), [main-files-organization-rule](./main-files-organization-rule.md) |
 | Componenti | [component-library](./component-library.md), [header-nav-spec](./header-nav-spec.md), [footer-rules](./footer-rules.md), [navigazione mobile](./wiki/concepts/mobile-navigation-contract.md) |
 | Mappe | [map-free-rules](./map-free-rules.md) (solo servizi gratuiti), [map-integration](./map-integration.md) |
-| SEO | [seo-multilingual-guide](./seo-multilingual-guide.md), [seo-implementation-plan](./seo-implementation-plan.md), [seo/posizionamento-google](./seo/posizionamento-google.md) |
+| SEO | [seo-multilingual-guide](./seo-multilingual-guide.md), [seo-implementation-plan](./seo-implementation-plan.md), [seo/posizionamento-google](wiki/reference/raccolta-funzionalita.md#posizionamento-google-f93b14dc0c) |
 | Accessibilità | [wcag-compliance-plan](./wcag-compliance-plan.md), [wcag-techniques-resolution](./wcag-techniques-resolution.md), [wcag-audit-checklist](./wcag-audit-checklist.md), [wcag-mauve-audit-notes](./wcag-mauve-audit-notes.md), [mobile-live-audit](./mobile-live-audit.md) |
-| Validazione e performance | [pagespeed-frontoffice-validation](./pagespeed-frontoffice-validation.md), [validation-in-depth](./validation-in-depth.md), [frontoffice-validation-batch](./frontoffice-validation-batch.md) |
+| Validazione e performance | [pagespeed-frontoffice-validation](./pagespeed-frontoffice-validation.md), [validation-in-depth](wiki/reference/raccolta-funzionalita.md#validation-in-depth-54fd79a368), [frontoffice-validation-batch](./frontoffice-validation-batch.md) |
 | Privacy | [gdpr-privacy](./gdpr-privacy.md) |
 | Prodotto | [prd](./prd.md), [product-roadmap](./product-roadmap.md) |
 | Qualità | [ponytail-audit-over-engineering](./ponytail-audit-over-engineering.md), [documentation-philosophy](./documentation-philosophy.md) |

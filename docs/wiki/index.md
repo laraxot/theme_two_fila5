@@ -17,7 +17,12 @@ Tema **Two** — secondo tema del progetto.
 
 | Cartella | Contenuto |
 |----------|-----------|
-| [concepts/](./concepts/) | [mobile-navigation-contract](./concepts/mobile-navigation-contract.md), [ponytail-audit](./concepts/ponytail-audit.md), [public-asset-deployment](./concepts/public-asset-deployment.md), [theme-root-uppercase-folders](./concepts/theme-root-uppercase-folders.md) |
+| [concepts/](./concepts/) | [mobile-navigation-contract](./concepts/mobile-navigation-contract.md), [ponytail-audit](reference/raccolta-funzionalita.md#ponytail-audit-d481ec70c6), [public-asset-deployment](./concepts/public-asset-deployment.md), [theme-root-uppercase-folders](reference/raccolta-funzionalita.md#theme-root-uppercase-folders-f5fae741d5) |
 | `decisions/`, `glossary/`, `how-to/`, `index/`, `reference/` | cartelle vuote (solo `.gitkeep`) |
 
 Altro: [log.md](./log.md), [AGENTS.md](./AGENTS.md) (istruzioni per chi mantiene la wiki). Indice di tutta la docs del tema: [../README.md](../README.md). Le cartelle `rules/` e `skills/` citate dal log iniziale non esistono.
+
+## Raccolte tematiche
+
+- [Funzionalita](reference/raccolta-funzionalita.md) · 18 fonti
+- [Storie e requisiti](reference/raccolta-storie-e-requisiti.md) · 2 fonti

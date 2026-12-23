@@ -14,7 +14,7 @@ tags: [seo, google, blog, contenuti, techplanner, noindex, indexnow]
 
 Portare sottana.com in cima alle ricerche dei titolari di studi dentistici e veterinari del Veneto: sia quelle
 «servizio + città» sia le domande che fanno prima di cercare un fornitore. Piano e mappa parole chiave →
-pagina: [../seo/posizionamento-google.md](../seo/posizionamento-google.md).
+pagina: [../seo/posizionamento-google.md](../wiki/reference/raccolta-funzionalita.md#posizionamento-google-f93b14dc0c).
 
 ## Accettazione
 
