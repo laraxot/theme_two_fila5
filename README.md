@@ -23,7 +23,6 @@ Tema frontend Two dell’ecosistema Laraxot, nato nel monorepo TechPlanner (`lar
 
 - PHP ^8.3, Laravel con Filament ^5.
 - Node per la build Vite/Tailwind.
-- `composer.json`: `laraxot/theme-two`, licenza dichiarata `proprietary` ma file `LICENSE` presente: da allineare e verificare.
 
 ## Installazione e uso
 
@@ -31,7 +30,7 @@ Nel monorepo TechPlanner il tema è già in `laravel/Themes/Two`; questo reposit
 
 ## Documentazione
 
-Documentazione in `docs/`; changelog in `CHANGELOG.md`.
+Documentazione in `docs/`; manuali in [docs/manuals/](docs/manuals/); changelog in `CHANGELOG.md`.
 
 ## Sviluppo
 
@@ -41,4 +40,4 @@ Documentazione in `docs/`; changelog in `CHANGELOG.md`.
 
 ## Licenza
 
-Nessuna licenza dichiarata in root: da verificare prima di riuso o redistribuzione.
+MIT (file `LICENSE` in root).
