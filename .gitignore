@@ -42,14 +42,9 @@ dist-ssr
 .git-blame-ignore-revs
 package-lock.json
 .php-cs-fixer.cache
-package-lock.json
 .git-rewrite/
-.php-cs-fixer.cache
-node_modules
-node_modules
 
 
-.git-rewrite/
 # Standard ignores (auto)
 node_modules/
 vendor/
@@ -58,17 +53,26 @@ vendor/
 *.bak
 *.bakcup
 *.backup.*
-node_modules
 *.*Zone.Identifier
 _docs/
 .cursor/
 .windsurf/
 .devcontainer/
-*.*Zone.Identifier
-.cursor/
-.windsurf/
 tests/AuditCoverage
+# Strumenti locali/IDE (wiki module-theme-root-hygiene)
+.agents/
+.codex/
+.opencode/
+.qwen/
+audit-coverage/
+rector.php
+phpinsights.php
+.php-cs-fixer.php
+.php-cs-fixer.dist.php
+*.lock
 
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
+docs/archive/
+docs/screenshots/

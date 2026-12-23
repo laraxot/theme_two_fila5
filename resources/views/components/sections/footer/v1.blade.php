@@ -179,10 +179,19 @@
             <div>
                 <h3 class="text-lg font-bold mb-5 text-white">{{ $services['title'] ?? __('pub_theme::header.navigation.services') }}</h3>
                 <ul class="space-y-3">
+                    {{-- Voce: testo semplice oppure {label, url}; con url diventa un link interno alla pagina del servizio. --}}
                     @foreach($services['items'] ?? [] as $item)
+                    @php
+                        $itemLabel = is_array($item) ? (string) ($item['label'] ?? '') : (string) $item;
+                        $itemUrl = is_array($item) ? (string) ($item['url'] ?? '') : '';
+                    @endphp
                     <li class="flex items-center gap-2 group">
                         <span class="w-1.5 h-1.5 bg-green-400 rounded-full group-hover:scale-150 transition-transform" aria-hidden="true"></span>
-                        <span class="text-sm text-gray-100 group-hover:text-white transition-colors">{{ $item }}</span>
+                        @if($itemUrl !== '')
+                        <a href="{{ $itemUrl }}" class="text-sm text-gray-100 hover:text-white underline-offset-4 hover:underline transition-colors">{{ $itemLabel }}</a>
+                        @else
+                        <span class="text-sm text-gray-100 group-hover:text-white transition-colors">{{ $itemLabel }}</span>
+                        @endif
                     </li>
                     @endforeach
                 </ul>
@@ -267,7 +276,7 @@
                        class="block w-full h-32 rounded-lg overflow-hidden border border-white/20 hover:border-white/40 transition-colors relative group focus:outline-none focus:ring-2 focus:ring-white">
                         {{-- Mobile: immagine sotto la piega -> lazy + dimensioni (niente salto di layout, niente byte sprecati). --}}
                         <img
-                            src="{{ asset('modules/techplanner/images/map-via-vanzo.png') }}"
+                            src="{{ asset('assets/techplanner/images/map-via-vanzo.png') }}"
                             loading="lazy" decoding="async" width="400" height="128"
                             alt="{{ __('pub_theme::footer.fields.map.alt') }}"
                             class="w-full h-full object-cover grayscale-[30%] contrast-[1.1] group-hover:grayscale-0 transition-all duration-500"
@@ -277,6 +286,8 @@
                         </div>
                     </a>
                     <p class="text-xs text-gray-100 mt-1">{{ __('pub_theme::footer.fields.map.helper_text') }}</p>
+                    {{-- Licenza ODbL dei dati OpenStreetMap: l'attribuzione accompagna sempre l'immagine. --}}
+                    <p class="text-xs text-gray-100"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">{{ __('pub_theme::footer.fields.map.attribution') }}<span class="sr-only"> {{ __('pub_theme::ui.sections.new_window.label') }}</span></a></p>
                 </div>
                 @endif
             </div>
@@ -312,3 +323,10 @@
         </div>
     </div>
 </footer>
+
+{{-- Altri blocchi della sezione footer (per esempio la neve delle feste, blocks.seasonal.snow): ognuno con la propria vista. --}}
+@foreach($blocks as $extraBlock)
+    @if(! ($extraBlock->type === 'footer' && $extraBlock->slug === 'main-footer') && is_string($extraBlock->view ?? null) && view()->exists($extraBlock->view))
+        @include($extraBlock->view, is_array($extraBlock->data) ? $extraBlock->data : [])
+    @endif
+@endforeach
