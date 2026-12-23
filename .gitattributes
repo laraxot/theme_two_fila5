@@ -9,3 +9,9 @@
 /.github export-ignore
 CHANGELOG.md export-ignore
 .styleci.yml export-ignore
+
+*.png binary !filter -eol
+*.jpg binary !filter -eol
+*.jpeg binary !filter -eol
+*.svg binary !filter -eol
+*.ttf binary !filter -eol
