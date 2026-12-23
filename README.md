@@ -1,37 +1,44 @@
-# Two
+# Two — tema frontend TechPlanner
 
-Tema frontend `Two` del monorepo `base_techplanner_fila5` (`laravel/Themes/Two`), basato su Tailwind CSS 4 e Vite, con viste Blade e componenti Filament 5.
+Tema frontend Two dell’ecosistema Laraxot, nato nel monorepo TechPlanner (`laravel/Themes/Two`): viste Blade, Tailwind CSS 4, Vite e componenti Filament 5.
 
-## Requisiti
+## Perché esiste
 
-- PHP ^8.3
-- Laravel con Filament ^5 (tables, schemas, forms, infolists, actions, notifications, widgets, support)
+È il volto pubblico delle applicazioni TechPlanner: separare il tema dal modulo di dominio permette di riusarlo e farlo evolvere senza toccare la logica di pianificazione.
 
-## Installazione
+## Cosa fa
 
-Repository dedicato: `laraxot/theme_two_fila5`. Nel monorepo il tema e' gia' in `laravel/Themes/Two`; il service provider e' `Themes\Two\Providers\ThemeServiceProvider`.
+- Viste Blade e risorse frontend in `resources/`, asset in `public/`.
+- Build con Vite e Tailwind (`vite.config.js`, `tailwind.config.js`).
+- Componenti Filament 5 dichiarati in `composer.json` (tables, schemas, forms, infolists, actions, notifications, widgets, support).
+- Test e Testbench presenti (`tests/`, `testbench.yaml`).
 
-```bash
-cd laravel/Themes/Two
-npm install
-npm run build
-```
+## Confini — cosa non fa
 
-Gli asset compilati restano in `public/` del tema (vedi `vite.config.js`).
+- Non contiene logica di dominio TechPlanner: quella vive in `module_techplanner_fila5`.
+- Non è il tema civico PA: per Design Comuni/AGID vedere Sixteen.
+- Contenuti e branding sono dell’applicazione ospite.
 
-## Configurazione
+## Stack e requisiti
 
-- `config/theme.php`
-- `vite.config.js`, `tailwind.config.js`, `postcss.config.js`
+- PHP ^8.3, Laravel con Filament ^5.
+- Node per la build Vite/Tailwind.
+- `composer.json`: `laraxot/theme-two`, licenza dichiarata `proprietary` ma file `LICENSE` presente: da allineare e verificare.
 
-## Test
+## Installazione e uso
 
-Non e' definito uno script di test nel tema.
+Nel monorepo TechPlanner il tema è già in `laravel/Themes/Two`; questo repository ne è la copia dedicata. Si monta come tema dell’app ospite e si compilano gli asset con Vite.
 
 ## Documentazione
 
-Vedi [docs/README.md](docs/README.md).
+Documentazione in `docs/`; changelog in `CHANGELOG.md`.
+
+## Sviluppo
+
+- Branch di lavoro: `dev`.
+- Prima di modificare: leggere `docs/` se presente e rispettare le convenzioni Laraxot (moduli grandi e chiari, niente duplicati di dominio).
+- Contributi via issue e pull request su GitHub, con descrizione del cambiamento e verifica effettuata.
 
 ## Licenza
 
-Vedi [LICENSE](LICENSE) (MIT). Nota: `composer.json` dichiara `proprietary`; licenza da confermare.
+Nessuna licenza dichiarata in root: da verificare prima di riuso o redistribuzione.
